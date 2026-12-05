@@ -1,0 +1,86 @@
+Cybersecurity professionals identify threats and weaknesses within an organisation's computer systems to find and fix vulnerabilities, allowing the company to remain safe from external attacks or intrusions. A career in cybersecurity can be ideal for professionals who have an interest in computer networks and data protection. Writing a good resume can help you present your capabilities to the recruiters and increase your chances of getting hired. In this article, we define a cybersecurity resume and discuss how to write one and share a template and an example resume that you can model to create your own.
+A cybersecurity resume is a document that cybersecurity professionals can use to convey their skills, professional experiences and proficiencies to potential employers. This resume shows hiring managers that an individual understands and can effectively secure information, instal and update security software, recover data, teach employees about security threats and work with other information technology (IT) professionals. Jobs that might require this type of resume include:
+Security analyst
+Cybersecurity analyst
+Information security analyst
+Security systems engineer
+IT security specialist
+Network security engineer
+Penetration testers
+The goal of this resume is to prove that the candidate has cybersecurity experience, programming knowledge, attention to detail, critical thinking and decision-making skills to be successful in their relevant position.
+How To Write A Cybersecurity Resume
+Here are the steps you can follow to write a resume if you are applying for a cybersecurity job:
+1. Read the job description
+Reading the job descriptions allows you to identify the various cybersecurity skills required by the recruiter, along with other relevant skills you may have that you can highlight on your resume. Emphasising these common skills can help the recruiter see how you can be a valuable resource to them.
+Make a note of the keywords as you read the job description. Keywords can help you directly match the requirements and increase the chances of bypassing screening rounds by applicant tracking systems software that companies may use to filter eligible applications. Reading through the job description can also help you understand the company's values and culture, which you can include in relevant sections.
+Related: What Is An Applicant Tracking System? Definition And Tips
+2. Write a header
+A header can include your name, contact information and the location of your residence. This ensures that the hiring managers can notice the information easily. Make sure the information is up to date as recruiting managers may contact you to inform the further steps of the application process.
+3. Draft a brief professional summary
+You can write a professional summary right below the header. A professional summary can assist you in summarising your resume by highlighting the key points of your education, experiences and skills and how they can benefit the company. You can also mention how the role can help you attain your future goals.
+Because this section is at the beginning of your resume, it is the first thing the recruiters read on a resume. Ensure that it has correct and relevant information to add value to your candidature.
+4. Describe your education and experience
+Describing your previous experiences along with the most relevant job responsibilities you have in cybersecurity can help the recruiting managers better understand your capabilities in the field. Your experience can help potential employers assess the responsibilities with which you are familiar and capable of undertaking after getting hired. While describing your experiences, write the most recent experiences first and use strong verbs to explain your job duties or accomplishments using the active voice. This can help you seem confident in the resume and also make the points easier to read.
+If your past jobs had somewhat similar responsibilities, try highlighting different points in each role to emphasise your versatility as a cybersecurity specialist. Mention five to eight points for the most recent experience and three to five points for the previous experiences.
+5. Mention necessary skills
+Mention the technical and soft skills you have that can help you in the field. You can match the skills section with the achievements, experiences or projects section to help show how proficient you are in using them. Cybersecurity is a vast field and may have multiple skills within the same category. You can mention all relevant technical skills and soft skills you have and group them based on their category.
+Here are some common skills for cybersecurity professionals that you may include in your resume:
+Web scraping
+Programming
+Data analytics
+Encryption
+Penetration testing
+Cloud security
+Automation
+Communication
+Time management
+Decision making
+Teamwork
+Attention to detail
+6. List relevant certifications
+Information security is continually developing and advancing. Recruiters often like to see the desire you have to learn and continue your education to gain expertise in your field. Mentioning these certifications can give you an extra advantage as it can also convince potential employers of your knowledge in that domain. Here are some certifications professionals from the cybersecurity field prefer:
+CompTIA Linux+
+CompTIA Security+
+CompTIA Cybersecurity Analyst (CySA+)
+CompTIA Advanced Security Practitioner (CASP+)
+CompTIA Penetration Tester (PenTest+)
+Certified Ethical Hacker (CEH)
+Certified Information Systems Auditor (CISA)
+Certified Information Security Manager (CISM)
+Certified Information Systems Security Professional (CISSP)
+Offensive Security Certified Professional (OSCP)
+SANS GIAC Security Essentials (GSEC)
+
+Cybersecurity Resume Template
+Here is a template you can refer to while making your resume:
+[First name] [Last name], [Degree or certification, if applicable]
+[Phone number] | [Email address] | [City], [State]
+Professional Summary
+[Two to three sentences that highlight years of experience, relevant skills, education or certifications and achievements as a professional.]
+Work Experience
+[Job Title] | [Employment dates]
+[Company Name] | [City], [State]
+[Job duty + outcome]
+[Job duty + outcome]
+Job duty + outcome]
+[Job duty + outcome]
+[Job duty + outcome]
+[Job Title] | [Employment dates]
+[Company Name] | [City], [State]
+[Job duty + outcome]
+[Job duty + outcome]
+[Job duty + outcome]
+Skills
+Option 1
+[Skill] | [Skill] | [Skill] | [Skill] | [Skill] | [Skill]
+Option 2
+[Category]: [Skill] | [Skill] | [Skill] | [Skill] | [Skill] | [Skill]
+[Category]: [Skill] | [Skill] | [Skill] | [Skill] | [Skill] | [Skill]
+Education
+Option 1
+[Degree and major], [Name of school or university]
+Option 2
+[Degree and major] | [Name of school or university]
+[City], [State]
+Optional
+[Certification name], [Host organisation] - [Year completed or expiration date]

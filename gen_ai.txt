@@ -1,0 +1,395 @@
+Generative artificial intelligence (GenAI) creates computer-generated content for various projects. Learn how to showcase your generative AI skills on a standout resume to aid your job search in this growing field.
+Key takeaways
+Your generative AI resume should help show employers that you have the necessary skills and knowledge for the job.
+Your education is important information for employers to consider, so include details such as where you graduated, your degree and major, and other relevant educational experience.
+Your resume can follow different formats, such as a chronological or functional resume.
+You can highlight your various strengths on your GenAI resume, such as proficiency in programming languages and prompt engineering.
+Discover how you can put together a high-quality generative AI resume. If you’re interested in further developing your GenAI skills, consider enrolling in the Google Promoting Essentials Specialization. In as little as four hours, you’ll have the opportunity to learn how to get more out of your generative AI prompts, as well as techniques in context management, solution design, software versioning, report writing, and more. Upon completion, you’ll earn a shareable certificate to add to your resume.
+What do employers look for in a generative AI resume?
+Potential employers will look for various skills when filling positions requiring generative AI knowledge. Some of the skills you could include in your generative AI resume are natural language processing (NLP), machine learning, prompt engineering, and data analytics. Understanding programming languages used for generative AI, such as Python, Java, and R, is also important.
+
+
+The key to entering or advancing in the field lies in combining your skills, education, and previous experience together to get the attention of potential employers who value your generative AI experience.
+
+Step 1: Create a generative AI resume template.
+You can choose from three resume format options to showcase your generative AI skills based on how you want to present your work:
+
+
+Chronological resume: A chronological resume focuses on your work experience, with your most recent experience at the top of the page and older work experience following that. If you have work experience, this is an ideal format to use. Many employers prefer this option when reviewing resumes.
+
+
+Functional resume: Use a functional resume format to highlight your skills and strengths with generative AI tools and skills. This may be a smart option if you're new to the generative AI field and lack prior work experience, especially if you've recently graduated or are transitioning from another career.
+
+
+Combination resume: A combination resume uses features of chronological and functional resumes to show the skills you used and learned in your previous work experience. Be aware that combination resumes can get long, and employers usually prefer resumes that are no more than two pages long.
+
+
+Step 2: Fill in your resume essentials.
+It’s important to include your contact information in an easy-to-spot location, usually near the top of the page, to make it easy for potential employers to reach you. If a position is specific to a certain location, include your name, email address, phone number, and city and state of residence.
+
+
+If you have one, it’s also a good idea to include a link to your website or online portfolio to give hiring managers examples of your previous work in generative AI.
+
+Step 3: Add your resume summary.
+A resume summary is a quick introduction using a short paragraph to highlight your experience or your goals in generative AI. You can include how many years you’ve worked in a particular industry, your skills, or the types of positions you’re interested in pursuing.
+
+
+If you have previous experience, this is a good place to offer a quick synopsis of what you’ve done. Recent graduates or people new to the generative AI field can focus on skills you’ve learned and your career goals.
+
+Step 4: Showcase your generative AI skills.
+Generative AI jobs require specific skills that vary depending on the position, industry, and other factors. Discover some skills you can include in your resume:
+
+
+Natural language processing (NLP): NLP allows AI models to interact with humans in a way that seems naturally human. You may need these skills if you’re working with chatbots, AI assistants, and other types of human interaction with AI involving language.
+
+
+Prompt engineering: This involves developing instructions for generative AI models to use the best inputs and outputs so the model can generate responses to user inquiries.
+
+
+Data analysis and management: Generative AI deals with large amounts of data, so it’s important to know how to manage it and make it work for you in a generative AI setting.
+
+
+Model optimization: Tools like TensorFlow use model optimization to help companies develop and execute generative AI models. This skill could be in high demand depending on the job or industry you want to work in.
+
+
+
+Employers also look for workplace skills such as teamwork, communication, and problem-solving. Potential employers are particularly looking for candidates who understand the value of continuous learning and are willing to adapt to changing technologies in the rapidly developing AI industry.
+
+Step 5: Include your professional experience.
+Your professional experience reflects your previous work and skills and helps hiring managers envision your future potential. Include examples of your work with generative AI and other tech-based solutions. Potential employers and hiring managers want to see what you’ve accomplished in your career and what you can bring to a new position.
+
+
+Remember to include the name of your employer, the dates you worked at the company, and your position title. You can also include relevant skills you used in the position or milestones. This is a good place to include keywords that could help you get your resume noticed based on keywords in the job description.
+
+Step 6: Feature your certifications and awards.
+Certifications can help you stand out from other applicants for a job. They show you’re willing to build on your generative AI knowledge.
+
+
+You can learn more about generative AI through courses on sites like Coursera or certification programs from providers such as Microsoft and AWS. 
+
+Step 7: Include your education.
+Your education is important information for employers to consider, especially if you’re a recent graduate or are starting out in the generative AI field. Include details like where you graduated from, your degree and major, and other relevant education experience.
+
+
+For an AI specialist position, 63 percent of specialists have a bachelor’s degree, while 17 percent have a master’s degree [1]. The top majors include computer engineering, computer science, electrical engineering, and mechanical engineering, according to Zippia [1].
+
+This resume is already fairly strong from an ATS (Applicant Tracking System) perspective because it contains:
+
+* Clear job title alignment (**AI Engineer**)
+* Relevant work experience
+* AI/ML keywords
+* Education section
+* Skills section
+* Certifications section
+
+However, for modern AI Engineer, Machine Learning Engineer, and Generative AI roles, the ATS score would likely be around **65–75/100** because several high-value keywords and sections are missing.
+
+# Resume Analysis
+
+## Candidate Summary
+
+**Name:** Jake Wyatt
+
+**Current Role:** AI Engineer / Machine Learning Software Engineer
+
+**Experience:** ~12+ years
+
+**Industries:** AI, Machine Learning, Sensor Fusion, Data Science
+
+**Strengths:**
+
+* Machine Learning
+* Sensor Perception
+* Sensor Data Fusion
+* Statistical Modeling
+* Deep Learning
+* NLP
+* Cloud Platforms
+* Robotics
+
+---
+
+# Missing ATS-Critical Information
+
+## 1. Technical Skills Section is Too Generic
+
+Current skills:
+
+* AI / ML Technology
+* Deep Learning
+* NLP
+* AWS
+* GCP
+
+ATS systems often search for exact technologies.
+
+### Add:
+
+**Programming Languages**
+
+* Python
+* Java
+* C++
+* SQL
+* R
+
+**Machine Learning Frameworks**
+
+* TensorFlow
+* PyTorch
+* Keras
+* Scikit-learn
+* XGBoost
+
+**Data Engineering**
+
+* Pandas
+* NumPy
+* Apache Spark
+* Hadoop
+
+**MLOps**
+
+* MLflow
+* Kubeflow
+* Docker
+* Kubernetes
+* Airflow
+
+**Cloud**
+
+* AWS SageMaker
+* Amazon Bedrock
+* Azure ML
+* Vertex AI
+
+---
+
+## 2. Missing Generative AI Keywords
+
+Most AI jobs in 2026 search for GenAI skills.
+
+### Add
+
+* Large Language Models (LLMs)
+* Generative AI
+* Prompt Engineering
+* Retrieval-Augmented Generation (RAG)
+* LangChain
+* LlamaIndex
+* OpenAI API
+* Claude API
+* Vector Databases
+* ChromaDB
+* Pinecone
+* FAISS
+* Semantic Search
+* Agentic AI
+
+These keywords significantly improve ATS ranking for modern AI positions.
+
+---
+
+## 3. No Quantified Achievements
+
+ATS and recruiters favor measurable impact.
+
+Current:
+
+> Design machine learning applications in sensor perception and sensor data fusion.
+
+Better:
+
+> Designed machine learning applications for sensor perception and sensor fusion, improving object detection accuracy by 18%.
+
+Current:
+
+> Coordinate simulation-based generation of training and validation data.
+
+Better:
+
+> Generated and validated over 2 million synthetic sensor samples, reducing data collection costs by 35%.
+
+---
+
+## 4. Missing Projects Section
+
+Modern ATS systems heavily value project experience.
+
+Add:
+
+### Selected AI Projects
+
+**Predictive Maintenance Platform**
+
+* Built machine learning system predicting equipment failures with 92% accuracy.
+* Reduced downtime by 25%.
+
+**Computer Vision Inspection System**
+
+* Developed CNN-based defect detection model using TensorFlow and OpenCV.
+* Achieved 96% classification accuracy.
+
+**LLM Knowledge Assistant**
+
+* Developed RAG chatbot using LangChain, OpenAI API, ChromaDB, and FAISS.
+* Reduced support response time by 60%.
+
+---
+
+## 5. Missing MLOps Experience
+
+ATS searches heavily for deployment keywords.
+
+Add:
+
+### MLOps & Deployment
+
+* CI/CD Pipelines
+* Docker
+* Kubernetes
+* GitHub Actions
+* Jenkins
+* Model Monitoring
+* Model Versioning
+* MLflow
+* SageMaker
+
+---
+
+## 6. Missing Data Science Keywords
+
+Add:
+
+* Feature Engineering
+* Data Mining
+* Data Cleaning
+* Predictive Analytics
+* A/B Testing
+* Data Visualization
+* Business Intelligence
+* ETL Pipelines
+
+---
+
+## 7. Weak Profile Section
+
+Current:
+
+> Deep knowledge of machine learning algorithms...
+
+Better ATS Version:
+
+> AI Engineer with 12+ years of experience designing, training, deploying, and optimizing Machine Learning, Deep Learning, Computer Vision, and NLP solutions. Experienced in Python, TensorFlow, PyTorch, AWS, MLOps, Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and cloud-native AI deployments. Proven track record delivering scalable AI systems that improve operational efficiency and business outcomes.
+
+---
+
+## 8. Missing Tools
+
+Add a dedicated section:
+
+### Tools & Technologies
+
+* Python
+* TensorFlow
+* PyTorch
+* Keras
+* Scikit-learn
+* OpenCV
+* Pandas
+* NumPy
+* SQL
+* Git
+* Docker
+* Kubernetes
+* MLflow
+* AWS SageMaker
+* Vertex AI
+* Azure ML
+
+---
+
+## 9. Missing Research / Publications
+
+For senior AI roles:
+
+### Publications
+
+* Research papers
+* Whitepapers
+* Conference presentations
+* Patents
+
+Even one publication can improve ATS ranking.
+
+---
+
+## 10. Missing Leadership Keywords
+
+Add:
+
+* Team Leadership
+* Mentoring
+* Stakeholder Management
+* Cross-functional Collaboration
+* Technical Architecture
+* Solution Design
+* Agile/Scrum
+
+---
+
+# High-Value ATS Keywords Missing
+
+These are commonly searched in AI Engineer job descriptions:
+
+```text
+Python
+TensorFlow
+PyTorch
+Keras
+Scikit-learn
+Deep Learning
+Computer Vision
+Machine Learning
+NLP
+LLM
+Generative AI
+RAG
+LangChain
+LlamaIndex
+Prompt Engineering
+Vector Database
+ChromaDB
+FAISS
+OpenAI API
+Claude API
+MLOps
+Docker
+Kubernetes
+MLflow
+AWS SageMaker
+Azure ML
+Vertex AI
+CI/CD
+Data Engineering
+Apache Spark
+Feature Engineering
+Predictive Analytics
+Model Deployment
+Model Monitoring
+Reinforcement Learning
+Time Series Forecasting
+ETL
+SQL
+Git
+
+### Most Important Improvements
+
+1. Add **Python, TensorFlow, PyTorch, Scikit-learn**.
+2. Add **quantified achievements** under every role.
+3. Add **Projects** section.
+4. Add **Generative AI, LLM, RAG, LangChain, Vector DB** keywords.
+5. Add **MLOps and deployment technologies**.
+6. Expand the profile summary with modern AI terminology.
+
+These changes alone would likely raise the ATS score from roughly **70/100 to 90–95/100** for current AI Engineer and Machine Learning Engineer job postings.

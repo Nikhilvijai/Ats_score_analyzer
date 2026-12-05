@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>heyy_GPT — AI Resume Analyzer</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #171a21;
+      --border: #2a2e38;
+      --text: #e8e9ec;
+      --muted: #9aa0ac;
+      --accent: #6c8cff;
+      --accent-hover: #5577f0;
+      --error: #ff6b6b;
+      --success: #4ade80;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 48px 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 32px;
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin: 0 0 6px;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .file-drop {
+      border: 1.5px dashed var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      text-align: center;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+      margin-bottom: 22px;
+    }
+
+    .file-drop:hover,
+    .file-drop.dragover {
+      border-color: var(--accent);
+      background: rgba(108, 140, 255, 0.06);
+    }
+
+    .file-drop input { display: none; }
+
+    .file-drop .icon { font-size: 1.6rem; margin-bottom: 6px; }
+    .file-drop .filename {
+      margin-top: 8px;
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 500;
+      word-break: break-all;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      background: #0f1115;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 12px 14px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      resize: vertical;
+      margin-bottom: 22px;
+    }
+
+    textarea:focus, .file-drop:focus-within {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    button.submit-btn {
+      width: 100%;
+      padding: 13px;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    button.submit-btn:hover:not(:disabled) { background: var(--accent-hover); }
+    button.submit-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .status {
+      display: none;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .status.visible { display: flex; }
+
+    .spinner {
+      width: 16px;
+      height: 16px;
+      border: 2px solid var(--border);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .error-box {
+      display: none;
+      background: rgba(255, 107, 107, 0.1);
+      border: 1px solid rgba(255, 107, 107, 0.3);
+      color: var(--error);
+      padding: 12px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      margin-top: 16px;
+    }
+
+    .error-box.visible { display: block; }
+
+    .report-card {
+      display: none;
+      white-space: pre-wrap;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--text);
+    }
+
+    .report-card.visible { display: block; }
+
+    .report-card h3 {
+      margin-top: 0;
+      font-size: 1rem;
+      color: var(--success);
+    }
+
+    footer {
+      color: var(--muted);
+      font-size: 0.78rem;
+      margin-top: 8px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>heyy_GPT</h1>
+      <p>AI-powered ATS resume analyzer — upload your resume and a job description to get instant feedback.</p>
+    </header>
+
+    <form id="analyzeForm" class="card">
+      <label for="fileInput">Resume (PDF only)</label>
+      <div class="file-drop" id="dropZone" tabindex="0">
+        <input type="file" id="fileInput" name="resume" accept=".pdf" required />
+        <div class="icon">📄</div>
+        <div>Click to upload or drag & drop your resume</div>
+        <div class="filename" id="fileName"></div>
+      </div>
+
+      <label for="description">Job description</label>
+      <div class="hint">Paste the job description you're applying for.</div>
+      <textarea
+        id="description"
+        name="description"
+        placeholder="e.g. Looking for a Machine Learning Engineer with experience in Python, PyTorch, and deploying models to production..."
+        required
+      ></textarea>
+
+      <button type="submit" class="submit-btn" id="submitBtn">Analyze Resume</button>
+
+      <div class="status" id="status">
+        <div class="spinner"></div>
+        <span>Analyzing your resume — this can take a moment...</span>
+      </div>
+
+      <div class="error-box" id="errorBox"></div>
+    </form>
+
+    <div class="card report-card" id="reportCard">
+      <h3>Analysis Report</h3>
+      <div id="reportContent"></div>
+    </div>
+
+    <footer>Runs locally via Ollama · Your resume is deleted from the server after analysis.</footer>
+  </div>
+
+  <script>
+    const form = document.getElementById('analyzeForm');
+    const dropZone = document.getElementById('dropZone');
+    const fileInput = document.getElementById('fileInput');
+    const fileName = document.getElementById('fileName');
+    const submitBtn = document.getElementById('submitBtn');
+    const status = document.getElementById('status');
+    const errorBox = document.getElementById('errorBox');
+    const reportCard = document.getElementById('reportCard');
+    const reportContent = document.getElementById('reportContent');
+
+    dropZone.addEventListener('click', () => fileInput.click());
+    dropZone.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') fileInput.click();
+    });
+
+    fileInput.addEventListener('change', () => {
+      if (fileInput.files.length) {
+        fileName.textContent = fileInput.files[0].name;
+      }
+    });
+
+    ['dragover', 'dragleave', 'drop'].forEach(evt => {
+      dropZone.addEventListener(evt, (e) => {
+        e.preventDefault();
+        if (evt === 'dragover') dropZone.classList.add('dragover');
+        if (evt === 'dragleave' || evt === 'drop') dropZone.classList.remove('dragover');
+      });
+    });
+
+    dropZone.addEventListener('drop', (e) => {
+      const files = e.dataTransfer.files;
+      if (files.length) {
+        fileInput.files = files;
+        fileName.textContent = files[0].name;
+      }
+    });
+
+    function resetUI() {
+      errorBox.classList.remove('visible');
+      errorBox.textContent = '';
+      reportCard.classList.remove('visible');
+      reportContent.textContent = '';
+    }
+
+    function showError(message) {
+      errorBox.textContent = message;
+      errorBox.classList.add('visible');
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      resetUI();
+
+      if (!fileInput.files.length) {
+        showError('Please select a PDF resume.');
+        return;
+      }
+
+      const formData = new FormData();
+      formData.append('resume', fileInput.files[0]);
+      formData.append('description', document.getElementById('description').value);
+
+      submitBtn.disabled = true;
+      status.classList.add('visible');
+
+      try {
+        const response = await fetch('/analyze', {
+          method: 'POST',
+          body: formData,
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          showError(data.error || 'Something went wrong. Please try again.');
+        } else {
+          reportContent.textContent = data.report;
+          reportCard.classList.add('visible');
+        }
+      } catch (err) {
+        showError('Could not reach the server. Please check your connection and try again.');
+      } finally {
+        submitBtn.disabled = false;
+        status.classList.remove('visible');
+      }
+    });
+  </script>
+</body>
+</html>

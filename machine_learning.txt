@@ -1,0 +1,40 @@
+Skills For Machine Learning Resumes
+A machine learning engineer should have a combination of data science and software engineering skills. 
+This is what you should demonstrate in your resume. Mention the programming languages you are familiar with, such as SQL, Python, R, and C. 
+Additionally, you should include ML fundamental skills such as deep learning, data structures, and neural networks.
+
+Your machine learning resume should focus on technical skills.
+You can demonstrate your soft skills throughout your resume, but it’s better to maintain the skills section focused on technical competencies. 
+If you’d like to know more ideas to include in your resume, take a look at our selection of hard skills for machine learning engineers. 
+
+Machine Learning 
+Deep Learning 
+Python (Programming Language) 
+Computer Vision 
+C++ 
+TensorFlow 
+Artificial Intelligence (AI) 
+Natural Language Processing (NLP) 
+Data Mining Algorithms 
+Java 
+Linux 
+Data Science 
+Apache Spark 
+Image Processing 
+PyTorch 
+Pattern Recognition 
+SQL 
+OpenCV 
+MATLAB 
+Keras Scikit-Learn 
+Neural 
+Networks 
+NumPy 
+Pandas(Software) 
+Artificial 
+Neural Networks 
+Git 
+Amazon Web Services (AWS)
+
+
+

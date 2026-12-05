@@ -1,0 +1,7 @@
+flask
+python-dotenv
+pypdf
+langchain-ollama
+langchain-chroma
+langchain-core
+langgraph
